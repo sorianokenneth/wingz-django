@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+*.sqlite3
+*.log
+local_settings.py
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Byte-compiled files
+*.pyc
